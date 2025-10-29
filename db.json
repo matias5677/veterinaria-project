@@ -1,0 +1,128 @@
+{
+  "pacientes": [
+    {
+      "id": 1,
+      "nombre": "Luna",
+      "especie": "Perro",
+      "raza": "Labrador",
+      "edad": "3",
+      "duenio": "Ana Perez",
+      "historial": "Vacunado"
+    },
+    {
+      "id": 2,
+      "nombre": "Milo",
+      "especie": "Gato",
+      "raza": "Siames",
+      "edad": "2",
+      "duenio": "Luis Gomez",
+      "historial": "Esterilizado"
+    },
+    {
+      "id": 3,
+      "nombre": "Coco",
+      "especie": "Perro",
+      "raza": "Bulldog",
+      "edad": "4",
+      "duenio": "Mar\u00eda Ruiz",
+      "historial": "Alergias"
+    },
+    {
+      "id": 4,
+      "nombre": "Nora",
+      "especie": "Gato",
+      "raza": "Mestizo",
+      "edad": "1",
+      "duenio": "Pablo Diaz",
+      "historial": "Recien nacido"
+    },
+    {
+      "id": 5,
+      "nombre": "Rocky",
+      "especie": "Perro",
+      "raza": "Boxer",
+      "edad": "5",
+      "duenio": "Carla Mendez",
+      "historial": "Problemas cardiacos"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@vet.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Mart\u00edn",
+      "email": "vet1@vet.com",
+      "password": "vet123",
+      "role": "veterinario"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Sof\u00eda",
+      "email": "vet2@vet.com",
+      "password": "vet123",
+      "role": "veterinario"
+    },
+    {
+      "id": 4,
+      "name": "Recepci\u00f3n",
+      "email": "recep@vet.com",
+      "password": "recep123",
+      "role": "veterinario"
+    },
+    {
+      "id": 5,
+      "name": "Backup",
+      "email": "backup@vet.com",
+      "password": "backup123",
+      "role": "veterinario"
+    }
+  ],
+  "turnos": [
+    {
+      "id": 1,
+      "pacienteId": 1,
+      "fecha": "2025-10-20",
+      "hora": "10:00",
+      "motivo": "Vacunaci\u00f3n",
+      "estado": "pendiente"
+    },
+    {
+      "id": 2,
+      "pacienteId": 2,
+      "fecha": "2025-10-21",
+      "hora": "11:30",
+      "motivo": "Control",
+      "estado": "confirmado"
+    },
+    {
+      "id": 3,
+      "pacienteId": 3,
+      "fecha": "2025-10-22",
+      "hora": "09:00",
+      "motivo": "Consulta",
+      "estado": "cancelado"
+    },
+    {
+      "id": 4,
+      "pacienteId": 4,
+      "fecha": "2025-10-23",
+      "hora": "14:00",
+      "motivo": "Desparasitaci\u00f3n",
+      "estado": "pendiente"
+    },
+    {
+      "id": 5,
+      "pacienteId": 5,
+      "fecha": "2025-10-24",
+      "hora": "15:30",
+      "motivo": "Operaci\u00f3n",
+      "estado": "confirmado"
+    }
+  ]
+}

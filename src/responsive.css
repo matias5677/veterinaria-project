@@ -1,0 +1,73 @@
+/* responsive.css - pega este archivo en src/ */
+
+/* 1) Forzar ancho completo en móviles */
+.container{
+  max-width:1100px; /* deja como está en escritorio */
+  margin:22px auto;
+  padding:0 18px;
+}
+
+/* 2) Ajustes globales para móviles */
+@media (max-width: 900px){
+  html, body, #root {
+    width: 100%;
+    overflow-x: hidden; /* evita scroll horizontal indeseado */
+  }
+
+  /* Hacer que la "container" ocupe todo el ancho */
+  .container{
+    max-width: 100% !important;
+    margin: 12px 0 !important;
+    padding: 0 12px !important;
+  }
+
+  /* Si tenés una grid con 2 columnas pasar a 1 columna (ya hay una regla, reforzamos) */
+  .grid{grid-template-columns: 1fr !important; gap: 12px !important}
+
+  /* Cabecera / nav: que no se achique y que los items envuelvan */
+  header, .header-inner, nav, .controls{
+    width:100% !important;
+    display:flex !important;
+    flex-wrap:wrap !important;
+    gap:8px !important;
+    align-items:center !important;
+  }
+
+  /* Links del nav ocupan lo necesario y permiten wrapping */
+  nav a, .controls a, nav button{
+    flex: 0 1 auto !important;
+    padding:8px 10px !important;
+    white-space:nowrap;
+  }
+
+  /* Formularios y campos: ocupar 100% en móvil */
+  input, textarea, select, .MuiInputBase-root, .form-control{
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  /* Tablas: permitir scroll horizontal en contenedor */
+  table{display:table; width:100%}
+  .table-wrap, .table-container, .MuiTableContainer-root{
+    width:100% !important;
+    overflow-x: auto;
+  }
+
+  /* Tarjetas: quitar padding lateral grande */
+  .card{padding:14px !important}
+
+  /* Botones: tamaño más cómodo */
+  button, .btn{padding:8px 10px !important}
+
+  /* Ajustes para inputs dentro de filas o columnas */
+  .row, .cols, .columns {display:block !important}
+
+  /* Si hay sidebar: que quede encima (no tocamos la lógica) */
+  .sidebar{width:100% !important; order: -1}
+
+}
+
+@media (max-width:420px){
+  .container{padding:0 8px !important}
+  h1{font-size:16px}
+}
